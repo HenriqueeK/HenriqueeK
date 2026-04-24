@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Henrique Konrad! 👋</h1>
+<h1 align="center">Olá, meu nome é Henrique Konrad! 👋</h1>
 <h3 align="center">Técnico de TI | Estudante da Univates | Entusiasta Linux, infraestrutura, redes e desenvolvimento</h3>
 <p align="center">
   Atualmente atuo como <b>Técnico do setor de TI</b> na Prefeitura de Santa Clara do Sul, gerenciando a infraestrutura e os servidores do município.
