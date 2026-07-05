@@ -24,7 +24,7 @@
 - 🎓 Estudante do curso técnico em **Informática** pela Univates (formatura prevista para 2026)
 - 🛠️ Foco prático em manutenção e gerenciamento de redes e infraestrutura de servidores
 - 🚀 Gosto de estudar e desenvolver soluções reais para o cotidiano, como sistemas web e automações para a administração pública
-- 📍 Baseado em Santa Clara do Sul, Brasil
+- 📍 Santa Clara do Sul, Brasil
 
 <br>
 
